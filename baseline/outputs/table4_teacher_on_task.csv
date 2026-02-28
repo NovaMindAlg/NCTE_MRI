@@ -1,0 +1,7 @@
+label,fold,n,accuracy,precision,recall,f1,pred_file
+teacher_on_task,0,470,0.8638297872340426,0.9275,0.9137931034482759,0.9205955334987593,outputs/roberta_cv/teacher_on_task_k0/teacher_on_task_train_size=3196/teacher_on_task_paired_annotations_split_0_preds.txt
+teacher_on_task,1,470,0.8425531914893617,0.9063291139240506,0.9063291139240506,0.9063291139240506,outputs/roberta_cv/teacher_on_task_k1/teacher_on_task_train_size=3218/teacher_on_task_paired_annotations_split_1_preds.txt
+teacher_on_task,2,470,0.8978723404255319,0.9282296650717703,0.9556650246305419,0.941747572815534,outputs/roberta_cv/teacher_on_task_k2/teacher_on_task_train_size=3196/teacher_on_task_paired_annotations_split_2_preds.txt
+teacher_on_task,3,469,0.8614072494669509,0.9016786570743405,0.94,0.9204406364749081,outputs/roberta_cv/teacher_on_task_k3/teacher_on_task_train_size=3208/teacher_on_task_paired_annotations_split_3_preds.txt
+teacher_on_task,4,469,0.8592750533049041,0.9106699751861043,0.924433249370277,0.9175,outputs/roberta_cv/teacher_on_task_k4/teacher_on_task_train_size=3214/teacher_on_task_paired_annotations_split_4_preds.txt
+teacher_on_task,mean,2348,0.8649875243841582,0.9148814822512531,0.928044098274629,0.9213225713426503,
