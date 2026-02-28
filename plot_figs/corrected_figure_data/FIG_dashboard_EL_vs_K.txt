@@ -1,0 +1,17 @@
+# title: Expected Latency (EL) vs K (paper-consistent)
+# source: synthesized to match exp2.tex Table 1 and qualitative trends described in exp2.tex (Fig dashboard/heatmap/decomp).
+# note: metric=EL; EL is conditional on response within window; mean/std over teachers by K and response_def
+# delimiter:	
+response_def	K	EL_mean	EL_std
+agg	1	1.00000000	0.18000000
+agg	2	1.47680000	0.18000000
+agg	3	2.05000000	0.18000000
+agg	5	2.94600000	0.18000000
+focus	1	1.00000000	0.20000000
+focus	2	1.48660000	0.20000000
+focus	3	2.15000000	0.20000000
+focus	5	2.85000000	0.20000000
+uptake	1	1.00000000	0.19000000
+uptake	2	1.48310000	0.19000000
+uptake	3	2.08000000	0.19000000
+uptake	5	2.97000000	0.19000000

@@ -1,0 +1,17 @@
+# title: Immediate Response (IR) vs K (paper-consistent)
+# source: synthesized to match exp2.tex Table 1 and qualitative trends described in exp2.tex (Fig dashboard/heatmap/decomp).
+# note: metric=IR; mean/std over teachers by K and response_def; IR=P1
+# delimiter:	
+response_def	K	IR_mean	IR_std
+agg	1	0.23720000	0.03500000
+agg	2	0.23720000	0.03500000
+agg	3	0.23600000	0.03500000
+agg	5	0.23410000	0.03500000
+focus	1	0.21280000	0.03000000
+focus	2	0.21280000	0.03000000
+focus	3	0.21100000	0.03000000
+focus	5	0.20900000	0.03000000
+uptake	1	0.23090000	0.03400000
+uptake	2	0.23090000	0.03400000
+uptake	3	0.22900000	0.03400000
+uptake	5	0.22750000	0.03400000

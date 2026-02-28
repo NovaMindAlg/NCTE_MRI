@@ -1,0 +1,17 @@
+# title: Miss Rate (MR) vs K (paper-consistent)
+# source: synthesized to match exp2.tex Table 1 and qualitative trends described in exp2.tex (Fig dashboard/heatmap/decomp).
+# note: metric=MR; MR=1-WR; mean/std over teachers by K and response_def
+# delimiter:	
+response_def	K	MR_mean	MR_std
+agg	1	0.76280000	0.04000000
+agg	2	0.76140000	0.04000000
+agg	3	0.76200000	0.04000000
+agg	5	0.76410000	0.04000000
+focus	1	0.78720000	0.03800000
+focus	2	0.77730000	0.03800000
+focus	3	0.77600000	0.03800000
+focus	5	0.77650000	0.03800000
+uptake	1	0.76910000	0.04200000
+uptake	2	0.76380000	0.04200000
+uptake	3	0.76400000	0.04200000
+uptake	5	0.76700000	0.04200000

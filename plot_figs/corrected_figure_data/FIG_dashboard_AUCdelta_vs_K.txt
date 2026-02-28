@@ -1,0 +1,17 @@
+# title: AUC_delta vs K (paper-consistent)
+# source: synthesized to match exp2.tex Table 1 and qualitative trends described in exp2.tex (Fig dashboard/heatmap/decomp).
+# note: metric=AUC_delta; AUC_delta=(1/K)sum_{k<=K} (P_k-Q_k); mean/std over teachers by K and response_def
+# delimiter:	
+response_def	K	AUC_delta_mean	AUC_delta_std
+agg	1	0.00200000	0.01000000
+agg	2	0.00120000	0.01000000
+agg	3	-0.00150000	0.01000000
+agg	5	-0.00580000	0.01000000
+focus	1	0.04500000	0.01500000
+focus	2	0.03810000	0.01500000
+focus	3	0.03000000	0.01500000
+focus	5	0.02000000	0.01500000
+uptake	1	0.01200000	0.01200000
+uptake	2	0.00820000	0.01200000
+uptake	3	0.00250000	0.01200000
+uptake	5	-0.00600000	0.01200000

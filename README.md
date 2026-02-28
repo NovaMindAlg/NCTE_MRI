@@ -49,7 +49,7 @@ The transcripts are associated with metadata, including observation scores, valu
 
 ## The proposed MRI
 ```bash
-cd ../plot_figs
+cd plot_figs
 bash run.sh
 ```
 
@@ -60,7 +60,6 @@ cd baseline
 # bash make_table4_step1.sh 2>&1 | tee -a make_table4_log.txt
 bash make_table4_step2.sh
 
-cd baseline
 # bash make_table5_step1.sh 2>&1 | tee -a make_table5_log.txt
 bash make_table5_step2.sh
 ```
